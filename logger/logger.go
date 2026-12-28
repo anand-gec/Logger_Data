@@ -100,5 +100,5 @@ func DebugLn(message string) {
 
 // Just log the message as debug\
 func PrintLn(message string) {
-	logger.Println(message)
+	logger.Print(message)
 }
